@@ -2,6 +2,8 @@
 
 [我眼中的哈佛大学Harvard University](https://zhuanlan.zhihu.com/p/23584122)
 
+[我眼中的耶鲁大学Yale University](https://zhuanlan.zhihu.com/p/23235345?refer=c_33356914)
+
 [在斯坦福大学就读是怎样一番体验？](https://www.zhihu.com/question/24286716)
 
 [2016-2017美国加州大学系统本科申请攻略](https://zhuanlan.zhihu.com/p/20592987)
