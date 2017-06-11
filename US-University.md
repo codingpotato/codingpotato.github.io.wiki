@@ -8,6 +8,8 @@
 
 [在斯坦福大学就读是怎样一番体验？](https://www.zhihu.com/question/24286716)
 
+[在加州大学伯克利分校 (UC Berkeley) 就读是怎样一番体验？](https://www.zhihu.com/question/24303462)
+
 [2016-2017美国加州大学系统本科申请攻略](https://zhuanlan.zhihu.com/p/20592987)
 
 [在纽约大学 (New York University) 就读是怎样一番体验？](https://www.zhihu.com/question/24300247)
