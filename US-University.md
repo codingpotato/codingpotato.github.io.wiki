@@ -22,6 +22,8 @@
 
 [求请教申请美国大学的文书怎么写？](https://www.zhihu.com/question/26086430)
 
+[原创｜教你如何写essay（一）：谁在看你的essay？想看到什么？](http://mp.weixin.qq.com/s?__biz=MzA5Njc5OTI2Nw==&mid=214372086&idx=1&sn=c898ea9b9871817cf3d2429a4296c8df#rd)
+
 # 英国
 
 [选校时英国大学排名到底怎么看？](https://www.zhihu.com/question/39992228)
