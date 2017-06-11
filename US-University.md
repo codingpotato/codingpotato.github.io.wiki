@@ -6,6 +6,8 @@
 
 [我眼中的耶鲁大学Yale University](https://zhuanlan.zhihu.com/p/23235345?refer=c_33356914)
 
+[在普林斯顿大学 (Princeton University) 就读是怎样一番体验？](https://www.zhihu.com/question/24322102)
+
 [在斯坦福大学就读是怎样一番体验？](https://www.zhihu.com/question/24286716)
 
 [在加州大学伯克利分校 (UC Berkeley) 就读是怎样一番体验？](https://www.zhihu.com/question/24303462)
