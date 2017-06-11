@@ -18,6 +18,8 @@
 
 # 英国
 
+[选校时英国大学排名到底怎么看？](https://www.zhihu.com/question/39992228)
+
 [在牛津大学 (University of Oxford) 就读是怎样的体验？](https://www.zhihu.com/question/24306768)
 
 [在剑桥大学 (University of Cambridge) 就读是怎样一番体验？](https://www.zhihu.com/question/24355775)
