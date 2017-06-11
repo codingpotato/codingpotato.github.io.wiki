@@ -12,6 +12,8 @@
 
 [在加州大学伯克利分校 (UC Berkeley) 就读是怎样一番体验？](https://www.zhihu.com/question/24303462)
 
+[在加州大学洛杉矶分校 (UCLA) 就读是怎样的体验？](https://www.zhihu.com/question/24305237)
+
 [斯坦福和加大伯克利这两所以创业文化闻名的湾区大学，在文化和教学上各自的独特之处是什么？](https://www.zhihu.com/question/20131999)
 
 [2016-2017美国加州大学系统本科申请攻略](https://zhuanlan.zhihu.com/p/20592987)
