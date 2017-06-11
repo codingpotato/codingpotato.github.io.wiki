@@ -28,6 +28,8 @@
 
 [在伦敦大学学院 (University College London) 就读是怎样一番体验？](https://www.zhihu.com/question/24312401)
 
+[在伦敦国王学院 (King's College London) 就读是怎样一番体验？](https://www.zhihu.com/question/24456048)
+
 [在利兹大学（the University of Leeds） 就读是怎样一番体验？](https://www.zhihu.com/question/24818102)
 
 # 其它
