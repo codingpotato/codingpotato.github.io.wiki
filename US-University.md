@@ -33,3 +33,5 @@
 # 其它
 
 [美国名校学霸们是怎么努力的？](https://www.zhihu.com/question/27020239)
+
+[国外大学食堂是什么样子的？](https://www.zhihu.com/question/52331381)
