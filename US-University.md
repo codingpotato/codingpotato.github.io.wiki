@@ -29,3 +29,7 @@
 [在伦敦大学学院 (University College London) 就读是怎样一番体验？](https://www.zhihu.com/question/24312401)
 
 [在利兹大学（the University of Leeds） 就读是怎样一番体验？](https://www.zhihu.com/question/24818102)
+
+# 其它
+
+[美国名校学霸们是怎么努力的？](https://www.zhihu.com/question/27020239)
