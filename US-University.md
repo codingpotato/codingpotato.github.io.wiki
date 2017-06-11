@@ -2,6 +2,8 @@
 
 [我眼中的哈佛大学Harvard University](https://zhuanlan.zhihu.com/p/23584122)
 
+[在哈佛大学（Harvard University）就读是怎样一番体验？](https://www.zhihu.com/question/24234672)
+
 [在麻省理工学院（MIT）就读是怎样的体验？](https://www.zhihu.com/question/24291763)
 
 [我眼中的耶鲁大学Yale University](https://zhuanlan.zhihu.com/p/23235345?refer=c_33356914)
