@@ -26,4 +26,6 @@
 
 [在帝国理工 (Imperial College London) 就读是怎样一番体验？](https://www.zhihu.com/question/24292718)
 
+[在伦敦大学学院 (University College London) 就读是怎样一番体验？](https://www.zhihu.com/question/24312401)
+
 [在利兹大学（the University of Leeds） 就读是怎样一番体验？](https://www.zhihu.com/question/24818102)
