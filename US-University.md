@@ -10,6 +10,10 @@
 
 [在斯坦福大学就读是怎样一番体验？](https://www.zhihu.com/question/24286716)
 
+[在莱斯大学（Rice University）就读是怎样一番体验？](https://www.zhihu.com/question/24334109)
+
+[转自CUUS：鸿篇巨制---Rice University](http://blog.renren.com/share/354636017/17422084920)
+
 [在加州大学伯克利分校 (UC Berkeley) 就读是怎样一番体验？](https://www.zhihu.com/question/24303462)
 
 [在加州大学洛杉矶分校 (UCLA) 就读是怎样的体验？](https://www.zhihu.com/question/24305237)
