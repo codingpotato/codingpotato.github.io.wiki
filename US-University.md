@@ -14,6 +14,8 @@
 
 [在哥伦比亚大学 (Columbia University) 就读是怎样一番体验？](https://www.zhihu.com/question/22132795)
 
+[在康奈尔大学 (Cornell University) 就读是怎样一番体验？](https://www.zhihu.com/question/24287042)
+
 [在莱斯大学（Rice University）就读是怎样一番体验？](https://www.zhihu.com/question/24334109)
 
 [转自CUUS：鸿篇巨制---Rice University](http://blog.renren.com/share/354636017/17422084920)
