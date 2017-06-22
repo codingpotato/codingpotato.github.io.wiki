@@ -18,6 +18,8 @@
 
 [在莱斯大学（Rice University）就读是怎样一番体验？](https://www.zhihu.com/question/24334109)
 
+[在卡内基梅隆大学 (Carnegie Mellon University) 就读是怎样一番体验？](https://www.zhihu.com/question/24295398)
+
 [转自CUUS：鸿篇巨制---Rice University](http://blog.renren.com/share/354636017/17422084920)
 
 [在加州大学伯克利分校 (UC Berkeley) 就读是怎样一番体验？](https://www.zhihu.com/question/24303462)
